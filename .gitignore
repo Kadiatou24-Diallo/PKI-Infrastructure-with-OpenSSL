@@ -1,0 +1,22 @@
+
+# Private keys - NEVER publish
+*.key
+*.key.pem
+private/
+private_keys/
+
+# Private key backups
+*.key.bak
+
+# PKI sensitive files
+private-index.txt
+serial
+*.srl
+
+# Temporary files
+*.tmp
+*.log
+
+# Backup files
+*.bak
+*.old
