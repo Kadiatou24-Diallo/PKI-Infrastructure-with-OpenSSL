@@ -2,16 +2,17 @@
 
 ## 1. Lab Overview
 
-This laboratory focuses on installing and verifying OpenSSL on Kali Linux.
+This laboratory introduces OpenSSL and verifies its installation in a Kali Linux environment.
 
-OpenSSL is an open-source cryptographic toolkit used for cryptographic operations, digital certificates, and secure communications.
+OpenSSL is an open-source cryptographic toolkit used for cryptographic operations, digital certificate management, key generation, and secure communications.
 
 ## 2. Objectives
 
 - Understand the role of OpenSSL in PKI.
-- Verify OpenSSL installation.
+- Verify OpenSSL installation on Kali Linux.
 - Identify the installed OpenSSL version.
-- Prepare the Linux environment for PKI implementation.
+- Locate the OpenSSL executable.
+- Verify the installed OpenSSL package.
 
 ## 3. Prerequisites
 
@@ -24,29 +25,77 @@ OpenSSL is an open-source cryptographic toolkit used for cryptographic operation
 | Component | Description |
 |---|---|
 | Operating System | Kali Linux |
-| Tool | OpenSSL |
+| Cryptographic Tool | OpenSSL |
+| Package Manager | APT |
 | Environment | Virtual Machine |
 
 ## 5. Practical Implementation
 
-To be completed during the laboratory.
+### Step 1: Check the OpenSSL version
+
+Command:
+
+```bash
+openssl version
+```
+
+**Explanation:**
+
+Displays the version of OpenSSL installed on the system.
+
+### Step 2: Locate the OpenSSL executable
+
+Command:
+
+```bash
+which openssl
+```
+
+**Explanation:**
+
+Displays the filesystem path of the OpenSSL executable.
+
+### Step 3: Verify the installed package
+
+Command:
+
+```bash
+dpkg -l openssl
+```
+
+**Explanation:**
+
+Displays package information and installation status for OpenSSL.
 
 ## 6. Testing and Verification
 
-To be documented.
+The three commands were executed successfully to verify:
+
+- OpenSSL version information.
+- OpenSSL executable location.
+- OpenSSL package installation status.
 
 ## 7. Results
 
-To be documented.
+OpenSSL installation was verified successfully in the Kali Linux environment.
 
 ## 8. Screenshots
 
-Screenshots will be added after practical implementation.
+### OpenSSL Installation and Verification
+
+![OpenSSL version and installation verification](screenshots/01-openssl-version.png)
 
 ## 9. Key Learning Points
 
-To be completed.
+- Understanding the purpose of OpenSSL.
+- Verifying cryptographic tools on Linux.
+- Locating installed executables.
+- Checking package installation status using APT tools.
 
 ## 10. Conclusion
 
-To be completed.
+This laboratory established the initial OpenSSL environment required for practical PKI implementation.
+
+The next laboratory will focus on cryptographic key generation using RSA.
+
+
